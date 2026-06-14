@@ -1,0 +1,14 @@
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\bin\Debug\net9.0\HellApp.exe
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\bin\Debug\net9.0\HellApp.deps.json
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\bin\Debug\net9.0\HellApp.runtimeconfig.json
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\bin\Debug\net9.0\HellApp.dll
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\bin\Debug\net9.0\HellApp.pdb
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\HellApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\HellApp.AssemblyInfoInputs.cache
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\HellApp.AssemblyInfo.cs
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\HellApp.csproj.CoreCompileInputs.cache
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\HellApp.dll
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\refint\HellApp.dll
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\HellApp.pdb
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\HellApp.genruntimeconfig.cache
+C:\Users\ilugo\OneDrive\Escritorio\CSharp\HellApp\obj\Debug\net9.0\ref\HellApp.dll
